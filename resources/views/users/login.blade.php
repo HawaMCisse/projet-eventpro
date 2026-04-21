@@ -13,7 +13,7 @@
     <!--end::Accessibility Meta Tags-->
 
     <!--begin::Primary Meta Tags-->
-    <meta name="title" content="AdminLTE 4 | Login Page v2" />
+    <meta name="title" content="EventPro" />
     <meta name="author" content="ColorlibHQ" />
     <meta
       name="description"
@@ -76,7 +76,10 @@
           >
             <h1 class="mb-0"><b>Admin</b>LTE</h1>
           </a>
-        </div>
+        </div> 
+        <a href="{{ route('password.request') }}">
+    I forgot my password
+</a>
         <div class="card-body login-card-body">
           <p class="login-box-msg">Sign in to start your session</p>
 
